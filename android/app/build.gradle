@@ -2,11 +2,11 @@ plugins { id 'com.android.application' }
 
 android {
     namespace 'com.byte.vortexiptvplus'
-    compileSdk 35
+    compileSdkVersion 35
     defaultConfig {
         applicationId 'com.byte.vortexiptvplus'
-        minSdk 23
-        targetSdk 28
+        minSdkVersion 23
+        targetSdkVersion 28
         versionCode 1
         versionName '1.0'
         buildConfigField 'String', 'APP_URL', '"https://byte-vortex-iptv-plus.onrender.com"'
