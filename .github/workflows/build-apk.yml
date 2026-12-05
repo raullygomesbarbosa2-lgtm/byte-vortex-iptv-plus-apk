@@ -27,4 +27,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create apk-v1 android/app/build/outputs/apk/debug/app-debug.apk --repo "$GITHUB_REPOSITORY" --title "Byte Vortex IPTV Plus APK v1" --notes "APK wrapper; app source archived unchanged and hosted backend required."
+          TAG="apk-build-${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" android/app/build/outputs/apk/debug/app-debug.apk --repo "$GITHUB_REPOSITORY" --title "Byte Vortex IPTV Plus APK ${GITHUB_RUN_NUMBER}" --notes "Updated launcher icon and landscape fullscreen behavior; original app source changed only for the requested player layout fix."
